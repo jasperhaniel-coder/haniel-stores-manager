@@ -76,4 +76,7 @@ This is a public demo credential, not a secret. Do not use it for any personal o
 
 This portfolio demo has one owner account and no email verification, password reset, staff roles, product images, checkout, or payment integration. Sample catalog names, stock, and prices are fictitious.
 
-**GitHub repository and live demo:** to be added after publication is approved.
+**Source code:** [GitHub repository](https://github.com/jasperhaniel-coder/haniel-stores-manager)  
+**Live demo:** [haniel-stores-manager-g0i8.onrender.com](https://haniel-stores-manager-g0i8.onrender.com)  
+**API health:** [health endpoint](https://haniel-stores-manager-g0i8.onrender.com/api/health)
+
