@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: haniel-stores-manager
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: NODE_ENV
+        value: production
+      - key: DB_PATH
+        value: data/haniel-stores.sqlite
+      - key: DEMO_MODE
+        value: true
+      - key: DEMO_EMAIL
+        value: demo@hanielstores.dev
+      - key: DEMO_PASSWORD
+        value: DemoPass2026!
